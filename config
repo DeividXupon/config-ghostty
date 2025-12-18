@@ -2,39 +2,35 @@ gtk-custom-css = tabs.css
 custom-shader = shaders/cursor_smear.glsl
 background-image-opacity = 0.05
 background-image-fit = cover
-theme = Atom One Dark
-background-blur = 40
-background-opacity = 0.9
-font-size = 10
-
-unfocused-split-opacity = 0.4
+theme = Catppuccin Mocha
+font-size = 14
 
 cursor-style = block
 cursor-style-blink = true
 cursor-opacity = 1.0
 
 # Keybindings
-keybind = ctrl+a>a=new_split:right
-keybind = ctrl+a>e=new_split:up
+keybind = ctrl+g>a=new_split:right
+keybind = ctrl+g>e=new_split:up
 
 # tab 
 gtk-tabs-location = bottom
-keybind = ctrl+a>t=new_tab
-keybind = ctrl+a>1=goto_tab:1
-keybind = ctrl+a>2=goto_tab:2
-keybind = ctrl+a>3=goto_tab:3
-keybind = ctrl+a>4=goto_tab:4
-keybind = ctrl+a>5=goto_tab:5
-keybind = ctrl+a>6=goto_tab:6
-keybind = ctrl+a>7=goto_tab:7
-keybind = ctrl+a>8=goto_tab:8
-keybind = ctrl+a>9=goto_tab:9
+keybind = ctrl+g>t=new_tab
+keybind = ctrl+g>1=goto_tab:1
+keybind = ctrl+g>2=goto_tab:2
+keybind = ctrl+g>3=goto_tab:3
+keybind = ctrl+g>4=goto_tab:4
+keybind = ctrl+g>5=goto_tab:5
+keybind = ctrl+g>6=goto_tab:6
+keybind = ctrl+g>7=goto_tab:7
+keybind = ctrl+g>8=goto_tab:8
+keybind = ctrl+g>9=goto_tab:9
 
 # Resize splits
-keybind = ctrl+a>h=resize_split:left,70
-keybind = ctrl+a>l=resize_split:right,70
-keybind = ctrl+a>k=resize_split:up,70
-keybind = ctrl+a>j=resize_split:down,70
+keybind = ctrl+g>h=resize_split:left,70
+keybind = ctrl+g>l=resize_split:right,70
+keybind = ctrl+g>k=resize_split:up,70
+keybind = ctrl+g>j=resize_split:down,70
 
 # Navigate splits
 keybind = ctrl+shift+h=goto_split:left
